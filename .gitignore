@@ -1,0 +1,20 @@
+# Virtual environments (huge, and recreated from requirements.txt)
+env/
+venv/
+.venv/
+
+# Python, Jupyter and macOS clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Saved models (recreated by running the notebooks)
+*.pkl
+*.joblib
+
+# Files the notebooks create
+exported-car-sales.csv
+car-sales-missing-dropped.csv
+
+# Secrets
+.env
